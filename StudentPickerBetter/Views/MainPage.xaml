@@ -1,0 +1,32 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="StudentPickerBetter.Views.MainPage"
+             Title="Student Picker">
+
+    <ScrollView Padding="20">
+        <StackLayout Spacing="15">
+
+            <Label Text="RANDOM SELECTOR"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalTextAlignment="Center" />
+
+            <Picker x:Name="ClassSelector"
+                    Title="Select a class"
+                    SelectedIndexChanged="OnClassSelected" />
+
+            <Label x:Name="ResultLabel"
+                   Text="???"
+                   FontSize="42"
+                   HorizontalTextAlignment="Center"
+                   FontAttributes="Bold" />
+
+            <Button Text="DRAW STUDENT"
+                    Clicked="OnDrawClicked" />
+
+            <Button Text="MANAGE CLASSES"
+                    Clicked="OnManageClicked" />
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

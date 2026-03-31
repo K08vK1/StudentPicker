@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\views\\manageclassespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\views\\manageclassespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\views\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\views\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\views\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\views\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\views\\manageclassespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\views\\manageclassespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|c:\\users\\tomto\\source\\repos\\studentpickerbetter\\studentpickerbetter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D62626AA-758C-4087-9260-431247289423}|StudentPickerBetter\\StudentPickerBetter.csproj|solutionrelative:studentpickerbetter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\MauiProgram.cs",
+              "RelativeToolTip": "StudentPickerBetter\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:29:30.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageClassesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\ManageClassesPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Views\\ManageClassesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\ManageClassesPage.xaml.cs",
+              "RelativeToolTip": "StudentPickerBetter\\Views\\ManageClassesPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA7wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:27:12.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\EditPage.xaml",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Views\\EditPage.xaml",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\EditPage.xaml",
+              "RelativeToolTip": "StudentPickerBetter\\Views\\EditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:27:31.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\EditPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Views\\EditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\EditPage.xaml.cs",
+              "RelativeToolTip": "StudentPickerBetter\\Views\\EditPage.xaml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwvz0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:27:38.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Classroom.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Models\\Classroom.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Models\\Classroom.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Models\\Classroom.cs",
+              "RelativeToolTip": "StudentPickerBetter\\Models\\Classroom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:24:28.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Models\\Student.cs",
+              "RelativeToolTip": "StudentPickerBetter\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:24:46.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManageClassesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\ManageClassesPage.xaml",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Views\\ManageClassesPage.xaml",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\ManageClassesPage.xaml",
+              "RelativeToolTip": "StudentPickerBetter\\Views\\ManageClassesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:26:55.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Views\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "StudentPickerBetter\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:28:30.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\Views\\MainPage.xaml",
+              "RelativeToolTip": "StudentPickerBetter\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:28:23.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\App.xaml.cs",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\App.xaml.cs",
+              "RelativeToolTip": "StudentPickerBetter\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:28:09.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\App.xaml",
+              "RelativeDocumentMoniker": "StudentPickerBetter\\App.xaml",
+              "ToolTip": "C:\\Users\\tomto\\source\\repos\\StudentPickerBetter\\StudentPickerBetter\\App.xaml",
+              "RelativeToolTip": "StudentPickerBetter\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:28:02.886Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
